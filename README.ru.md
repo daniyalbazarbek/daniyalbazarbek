@@ -68,7 +68,7 @@ team:       NomadX — founder
 ## 📈 Активность
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daniyalbazarbek/daniyalbazarbek/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
+  <img src="https://raw.githubusercontent.com/daniyalbazarbek/daniyalbazarbek/refs/heads/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
 </p>
 
 ---
