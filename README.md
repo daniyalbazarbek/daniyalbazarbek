@@ -42,7 +42,7 @@ team:       NomadX — founder
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,ts,js,php,docker,linux,ansible,git,github,postgres,mysql,redis,nginx,bash&theme=dark&perline=8" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=py,java,php,laravel,ts,js,vue,html,css,postgres,mysql,redis,docker,linux,nginx,ansible,bash,git,github&theme=dark&perline=8" alt="Tech stack"/>
 </p>
 
 ---
