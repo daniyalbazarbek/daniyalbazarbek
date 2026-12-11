@@ -29,7 +29,7 @@ role:       Full-Stack Developer
 stack:      Python · Java · TypeScript · PHP
 focus:      DevOps · Cybersecurity · AI
 university: SDU University
-team:       NomadX — founder
+team:       NomadX — founder (CTF / cybersecurity team)
 ```
 
 - 🎓 Studying at **SDU University**
