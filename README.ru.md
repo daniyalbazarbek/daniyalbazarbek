@@ -58,7 +58,7 @@ team:       NomadX — founder (CTF / кибербезопасность)
   </tr>
   <tr>
     <td align="right"><b>Инструменты</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="32" alt="Git, GitHub"/></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" height="32" alt="Git, GitHub, GitLab"/></td>
   </tr>
 </table>
 
