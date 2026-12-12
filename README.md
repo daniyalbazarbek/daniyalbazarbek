@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:12324F,100:00E5FF&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42"/>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC,55:A5F3FC,100:22D3EE&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=0B0F19&animation=fadeIn&fontAlignY=42" width="100%" alt="Daniyal Bazarbek — Full-Stack Developer"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19%2C55:12324F%2C100:00E5FF&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC%2C55:A5F3FC%2C100:22D3EE&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=0B0F19&animation=fadeIn&fontAlignY=42" width="100%" alt="Daniyal Bazarbek — Full-Stack Developer"/>
   </picture>
 </h1>
 
@@ -97,7 +97,8 @@ team:       NomadX — founder (CTF / cybersecurity team)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:12324F,100:0B0F19&height=80&section=footer"/>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,55:A5F3FC,100:F8FAFC&height=80&section=footer" width="100%" alt="footer"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF%2C55:12324F%2C100:0B0F19&height=80&section=footer"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE%2C55:A5F3FC%2C100:F8FAFC&height=80&section=footer" width="100%" alt="footer"/>
   </picture>
 </p>
+
