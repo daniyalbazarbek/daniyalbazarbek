@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://t.me/daniyal_bazarbek"><img src="https://img.shields.io/badge/Telegram-@daniyal__bazarbek-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:bazarbekdaniyal1@gmail.com"><img src="https://img.shields.io/badge/Email-bazarbekdaniyal1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/daniyalbazarbek"><img src="https://raw.githubusercontent.com/daniyalbazarbek/daniyalbazarbek/main/assets/linkedin-badge.svg" alt="LinkedIn"/></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=daniyalbazarbek&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
@@ -28,7 +34,7 @@ team:       NomadX — founder (CTF / кибербезопасность)
 ```
 
 - 🛡️ Основатель **NomadX** — команды по кибербезопасности и CTF
-- 🔭 Сейчас изучаю **AI** и автоматизацию безопасности · 💼 Открыт к стажировкам и сотрудничеству
+- 🔭 Сейчас изучаю **AI** и автоматизацию безопасности
 
 ---
 
@@ -72,14 +78,6 @@ team:       NomadX — founder (CTF / кибербезопасность)
 </p>
 
 ---
-
-## 🤝 Связаться
-
-<p align="center">
-  <a href="https://t.me/daniyal_bazarbek"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="mailto:bazarbekdaniyal1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://linkedin.com/in/daniyalbazarbek"><img src="https://raw.githubusercontent.com/daniyalbazarbek/daniyalbazarbek/main/assets/linkedin-badge.svg" alt="LinkedIn"/></a>
-</p>
 
 <p align="center"><i>«Сломай, пойми, собери лучше.»</i></p>
 
