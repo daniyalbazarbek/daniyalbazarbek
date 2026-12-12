@@ -1,5 +1,8 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:12324F,100:00E5FF&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=20" width="100%" alt="Daniyal Bazarbek"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:12324F,100:00E5FF&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8FAFC,55:A5F3FC,100:22D3EE&height=220&section=header&text=Daniyal%20Bazarbek&fontSize=64&fontColor=0B0F19&animation=fadeIn&fontAlignY=42" width="100%" alt="Daniyal Bazarbek — Full-Stack Developer"/>
+  </picture>
 </h1>
 
 <p align="center">
@@ -8,16 +11,14 @@
 
 <p align="center">
   <a href="README.md">English</a> &nbsp;·&nbsp; <b>Русский</b>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=daniyalbazarbek&style=flat-square&color=00E5FF&label=PROFILE+VIEWS" height="20" alt="Profile views"/>
 </p>
 
 <p align="center">
   <a href="https://t.me/daniyal_bazarbek"><img src="https://img.shields.io/badge/Telegram-@daniyal__bazarbek-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
   <a href="mailto:bazarbekdaniyal1@gmail.com"><img src="https://img.shields.io/badge/Email-bazarbekdaniyal1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://linkedin.com/in/daniyalbazarbek"><img src="https://raw.githubusercontent.com/daniyalbazarbek/daniyalbazarbek/main/assets/linkedin-badge.svg" alt="LinkedIn"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=daniyalbazarbek&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
@@ -36,15 +37,30 @@ team:       NomadX — founder (CTF / кибербезопасность)
 - 🛡️ Основатель **NomadX** — команды по кибербезопасности и CTF
 - 🔭 Сейчас изучаю **AI** и автоматизацию безопасности
 
----
-
 ## 🛠️ Стек
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,php,laravel,ts,js,vue,html,css,postgres,mysql,redis,docker,linux,nginx,ansible,bash,git,github&theme=dark&perline=8" width="384" height="144" alt="Tech stack"/>
-</p>
-
----
+<table align="center">
+  <tr>
+    <td align="right"><b>Языки</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,java,ts,php&theme=dark" height="32" alt="Python, Java, TypeScript, PHP"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Фронтенд</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vue,html,css&theme=dark" height="32" alt="Vue, HTML, CSS"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Бэкенд и данные</b></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,postgres,mysql,redis&theme=dark" height="32" alt="Laravel, PostgreSQL, MySQL, Redis"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,linux,nginx,ansible,bash&theme=dark" height="32" alt="Docker, Linux, Nginx, Ansible, Bash"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Инструменты</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github&theme=dark" height="32" alt="Git, GitHub"/></td>
+  </tr>
+</table>
 
 ## 📊 Статистика GitHub
 
@@ -58,17 +74,15 @@ team:       NomadX — founder (CTF / кибербезопасность)
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daniyalbazarbek&theme=github_dark"/>
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daniyalbazarbek&theme=github" alt="Stats"/>
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=daniyalbazarbek&theme=github" alt="Stats"/>
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=daniyalbazarbek&hide_border=true&background=0D1117&ring=00E5FF&fire=7C4DFF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-    <img height="180" src="https://streak-stats.demolab.com?user=daniyalbazarbek&hide_border=true&background=FFFFFF&ring=0891B2&fire=7C4DFF&currStreakLabel=0891B2&sideLabels=24292F&dates=57606A&currStreakNum=24292F&sideNums=24292F" alt="Streak"/>
+    <img width="49%" src="https://streak-stats.demolab.com?user=daniyalbazarbek&hide_border=true&background=FFFFFF&ring=0891B2&fire=7C4DFF&currStreakLabel=0891B2&sideLabels=24292F&dates=57606A&currStreakNum=24292F&sideNums=24292F" alt="Streak"/>
   </picture>
 </p>
 
----
-
-## 📈 Активность
+## 🐍 Змейка контрибуций
 
 <p align="center">
   <picture>
@@ -82,5 +96,8 @@ team:       NomadX — founder (CTF / кибербезопасность)
 <p align="center"><i>«Сломай, пойми, собери лучше.»</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:12324F,100:0B0F19&height=120&section=footer" width="100%" alt="footer"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,55:12324F,100:0B0F19&height=80&section=footer"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,55:A5F3FC,100:F8FAFC&height=80&section=footer" width="100%" alt="footer"/>
+  </picture>
 </p>
